@@ -2,7 +2,7 @@
   <img src=".github/banner.svg" alt="Stock Médico Rfid: Inventario de medicamentos con lectores RFID y alertas en tiempo real" width="100%">
 </p>
 
-# 🏥 Sistema de Gestión de Stock Médico con RFID
+# Sistema de Gestión de Stock Médico con RFID
 
 <p align="center">
   <img src="https://img.shields.io/badge/Node.js-18+-green?style=for-the-badge&logo=node.js" alt="Node.js">
@@ -16,7 +16,7 @@ Sistema integral para la gestión de inventario de medicamentos e insumos médic
 
 ---
 
-## 📋 Tabla de Contenidos
+## Tabla de Contenidos
 
 - [Características](#-características)
 - [Arquitectura del Sistema](#-arquitectura-del-sistema)
@@ -34,22 +34,22 @@ Sistema integral para la gestión de inventario de medicamentos e insumos médic
 
 ---
 
-## ✨ Características
+## Características
 
-### 📦 Gestión de Inventario
+### Gestión de Inventario
 - **Control de stock en tiempo real** con tecnología RFID
 - **Gestión de lotes** con fechas de vencimiento y trazabilidad
 - **Múltiples categorías** de productos (medicamentos, insumos, equipos)
 - **Control por áreas/departamentos** (Urgencias, Cirugía, Pediatría, etc.)
 - **Historial completo** de movimientos de stock
 
-### 🏷️ Tecnología RFID
+### Tecnología RFID
 - **Lectura automática** de tags RFID con ESP32 + RC522
 - **Múltiples tags por lote** para seguimiento granular
 - **Detección en tiempo real** vía WebSocket
 - **Diagnóstico automático** del módulo RFID
 
-### 📊 Predicciones y Análisis
+### Predicciones y Análisis
 - **Motor de predicción** con múltiples algoritmos:
   - Promedio móvil simple y ponderado
   - Regresión lineal para tendencias
@@ -58,31 +58,31 @@ Sistema integral para la gestión de inventario de medicamentos e insumos médic
 - **Predicciones** mensuales, trimestrales y anuales
 - **Niveles de confianza** basados en datos históricos
 
-### 🚨 Sistema de Alertas
+### Sistema de Alertas
 - **Stock bajo** - Productos bajo el mínimo
 - **Próximos a vencer** - Alertas de caducidad
 - **Productos vencidos** - Identificación automática
 - **Predicciones insuficientes** - Stock futuro en riesgo
 
-### 📋 Prescripciones Médicas
+### Prescripciones Médicas
 - **Gestión de recetas** electrónicas
 - **Despacho controlado** con QR
 - **Trazabilidad médico-paciente**
 - **Historial de dispensaciones**
 
-### 👥 Gestión de Usuarios
+### Gestión de Usuarios
 - **Roles diferenciados**: Admin, Farmacéutico, Farmacéutico Jefe, Enfermero, Supervisor, Auditor, Despacho
 - **Autenticación JWT** segura
 - **Auditoría completa** de acciones
 - **Control de permisos** granular
 
-### 📈 Reportes y Exportación
+### Reportes y Exportación
 - **Reportes programados** (diarios, semanales, mensuales)
 - **Exportación** en PDF, Excel, CSV
 - **Envío automático** por email
 - **Dashboard interactivo** con gráficos
 
-### 🔔 Notificaciones (MediChat)
+### Notificaciones (MediChat)
 - **Bot de WhatsApp integrado** (MediChat) para:
   - Envío de recetas médicas con QR
   - Alertas de stock bajo y productos vencidos
@@ -92,7 +92,7 @@ Sistema integral para la gestión de inventario de medicamentos e insumos médic
 
 ---
 
-## 🏗️ Arquitectura del Sistema
+## Arquitectura del Sistema
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────┐
@@ -126,7 +126,7 @@ Sistema integral para la gestión de inventario de medicamentos e insumos médic
 
 ---
 
-## 📋 Requisitos Previos
+## Requisitos Previos
 
 ### Software
 | Componente | Versión Mínima | Descripción |
@@ -146,11 +146,11 @@ Sistema integral para la gestión de inventario de medicamentos e insumos médic
 
 ---
 
-## 🚀 Instalación
+## Instalación
 
 ### 1. Clonar el Repositorio
 ```bash
-git clone https://github.com/jomaguevco/sistema_rfid.git
+git clone https://github.com/jomaguevco/stock-medico-rfid.git
 cd sistema_rfid
 ```
 
@@ -255,13 +255,13 @@ node src/app.js
 | **Químico Farmacéutico** | `quimico1` | `quimico123` |
 | **Médico** | `medico_juan_perez` | `medico123` |
 
-> 💡 Hay más usuarios disponibles: `quimico2-5` y otros médicos como `medico_carlos_ramirez`, `medico_diego_soto`, etc.
+> Hay más usuarios disponibles: `quimico2-5` y otros médicos como `medico_carlos_ramirez`, `medico_diego_soto`, etc.
 
-> ⚠️ **Importante:** Cambia las contraseñas por defecto en producción.
+> **Importante:** Cambia las contraseñas por defecto en producción.
 
 ---
 
-## 🔧 Configuración del Hardware
+## Configuración del Hardware
 
 ### Conexión ESP32 + RC522
 
@@ -290,14 +290,14 @@ node src/app.js
 ### Verificar Conexión RFID
 El sistema mostrará en consola:
 ```
-✓ Sistema RFID iniciado correctamente
-✓ Esperando tags RFID...
-💓 Sistema activo, escuchando tags...
+Sistema RFID iniciado correctamente
+Esperando tags RFID...
+Sistema activo, escuchando tags...
 ```
 
 ---
 
-## 📁 Estructura del Proyecto
+## Estructura del Proyecto
 
 ```
 sistema_rfid/
@@ -393,7 +393,7 @@ sistema_rfid/
 
 ---
 
-## 🔌 Módulos del Sistema
+## Módulos del Sistema
 
 ### 1. Dashboard
 - **Resumen general** del inventario
@@ -457,7 +457,7 @@ sistema_rfid/
 
 ---
 
-## 🔗 API REST
+## API REST
 
 ### Autenticación
 ```http
@@ -525,7 +525,7 @@ const data = await response.json();
 
 ---
 
-## 🗄️ Base de Datos
+## Base de Datos
 
 ### Diagrama Simplificado
 
@@ -594,7 +594,7 @@ const data = await response.json();
 
 ---
 
-## 📈 Predicciones de Consumo
+## Predicciones de Consumo
 
 ### Algoritmos Implementados
 
@@ -643,7 +643,7 @@ prediction = intercept + (slope * futureDays)
 
 ---
 
-## 🔒 Seguridad
+## Seguridad
 
 ### Autenticación
 - **JWT (JSON Web Tokens)** para sesiones
@@ -673,7 +673,7 @@ prediction = intercept + (slope * futureDays)
 
 ---
 
-## 💻 Uso del Sistema
+## Uso del Sistema
 
 ### Flujo de Trabajo Típico
 
@@ -703,7 +703,7 @@ prediction = intercept + (slope * futureDays)
 
 ---
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 ### El RFID no detecta tags
 1. Verificar conexiones físicas
@@ -733,7 +733,7 @@ mysql -u root -p rfid_stock_db
 
 ---
 
-## 📧 Soporte
+## Soporte
 
 - **Repositorio:** https://github.com/jomaguevco/sistema_rfid
 - **Issues:** Reportar problemas en GitHub Issues
@@ -741,13 +741,13 @@ mysql -u root -p rfid_stock_db
 
 ---
 
-## 📄 Licencia
+## Licencia
 
 Este proyecto está bajo la Licencia MIT. Puedes usarlo, modificarlo y distribuirlo libremente.
 
 ---
 
-**Desarrollado con ❤️ para instituciones de salud**
+**Desarrollado con para instituciones de salud**
 
 ---
 
