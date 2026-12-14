@@ -1,3 +1,7 @@
+<p align="center">
+  <img src=".github/banner.svg" alt="Stock Médico Rfid: Inventario de medicamentos con lectores RFID y alertas en tiempo real" width="100%">
+</p>
+
 # 🏥 Sistema de Gestión de Stock Médico con RFID
 
 <p align="center">
@@ -745,3 +749,8 @@ Este proyecto está bajo la Licencia MIT. Puedes usarlo, modificarlo y distribui
 
 **Desarrollado con ❤️ para instituciones de salud**
 
+---
+
+<p align="center">
+  <sub>Hecho por <a href="https://github.com/jomaguevco">José Mariano Guevara</a> · Chiclayo, Perú</sub>
+</p>
